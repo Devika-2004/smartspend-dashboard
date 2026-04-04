@@ -6,7 +6,9 @@ It helps users track income, expenses, and gain meaningful financial insights th
 
 This project focuses on frontend design, data visualization, and user experience, simulating a real-world fintech dashboard.
 
+
 🚀 Features
+
 📊 Dashboard Overview
 Summary cards: Total Balance, Income, Expenses
 Interactive charts for financial visualization
@@ -38,6 +40,7 @@ Animations: Framer Motion
 Utilities: html2canvas, jsPDF
 Backend: Node.js + Express (optional)
 Database: MongoDB (optional)
+
 🧠 Approach
 Built using component-based architecture
 State managed with React Hooks (useState, useEffect)
@@ -46,9 +49,12 @@ Clean UI design
 Smooth user experience
 Readable and maintainable code
 Designed to simulate a real-world finance dashboard
+
 🔐 Role-Based UI (Simulated)
 Basic frontend role simulation
 Different UI behaviors for viewer/admin (conceptual)
+
+
 ▶️ How to Run Locally
 1. Clone the repository
 git clone https://github.com/Devika-2004/smartspend-dashboard.git
@@ -72,17 +78,25 @@ npm start
 Frontend runs on:
 
 http://localhost:3000
+
 ⚠️ Note
 This project is focused on frontend UI/UX
 Backend is optional and added for extended functionality
 Dashboard can work with mock/local data as well
 Live deployment is not included due to time constraints
+
+
 📁 Project Structure (Simplified)
 smartspend-dashboard/
  ├── client/        # React frontend
  ├── server/        # Node.js backend
  ├── README.md
 📬 Submission Info
+
+ScreenShot :
+![alt dashboard](image.png)
+
+
 GitHub Repository:
 👉 https://github.com/Devika-2004/smartspend-dashboard
 💡 Future Improvements
